@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Dumbbell Cards
+Comment=Browse and flip dumbbell exercise cards
+Exec=/usr/bin/python3 /home/cport/Git/workout_cards/dumbbell_cards.py
+TryExec=/usr/bin/python3
+Path=/home/cport/Git/workout_cards
+Icon=/home/cport/Git/workout_cards/assets/dumbbell-cards.svg
+Terminal=false
+Categories=Education;Sports;
+Keywords=workout;exercise;fitness;dumbbell;cards;
+StartupNotify=true
